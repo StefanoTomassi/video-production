@@ -1,0 +1,7 @@
+raw/
+output/
+work/
+assets/
+__pycache__/
+.venv/
+*.pyc

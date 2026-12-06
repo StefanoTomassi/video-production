@@ -1,0 +1,115 @@
+{
+  "output": {
+    "dir": "output",
+    "main_file": "HIVE_demo_1080p.mp4",
+    "web_file": "HIVE_demo_720p_web.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "crf": 18,
+    "preset": "medium"
+  },
+  "style": {
+    "font_candidates": [
+      "C:/Windows/Fonts/segoeuib.ttf",
+      "C:/Windows/Fonts/segoeui.ttf",
+      "C:/Windows/Fonts/arialbd.ttf",
+      "C:/Windows/Fonts/arial.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+      "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+    ],
+    "bg_top": [16, 21, 30],
+    "bg_bottom": [7, 10, 15],
+    "fg": [235, 240, 245],
+    "muted": [150, 160, 175],
+    "accent": [0, 150, 255],
+    "grid_alpha": 14,
+    "card": {
+      "title_font_ratio": 0.050,
+      "subtitle_font_ratio": 0.026,
+      "footer_font_ratio": 0.018
+    },
+    "overlay": {
+      "font_size": 52,
+      "max_text_width": 1150,
+      "margin_x": 60,
+      "margin_bottom": 70,
+      "panel_alpha": 205
+    }
+  },
+  "cards": {
+    "title": {
+      "duration": 8.0,
+      "title": "HIVE",
+      "subtitle": "Holistic Injury Visualization Environment",
+      "footer": "Open-source analysis of virtual crash simulations"
+    },
+    "outro": {
+      "duration": 10.0,
+      "title": "HIVE",
+      "subtitle": "Free and open source (GPLv3)",
+      "footer": "github.com/StefanoTomassi/HIVE---Holistic-Injury-Visualization-Environment"
+    }
+  },
+  "thumbnail": {
+    "title": "HIVE",
+    "subtitle": "Holistic Injury Visualization Environment",
+    "footer": "Open-source passive safety analysis"
+  },
+  "scenes": [
+    {
+      "id": "crash_replay",
+      "file": "raw/scene2_crash_replay.mp4",
+      "take": {"start": 2.0, "end": 16.0},
+      "overlays": [
+        {"text": "From raw simulation to full accident replay", "start": 1.5, "end": 12.0}
+      ]
+    },
+    {
+      "id": "data_extraction",
+      "file": "raw/scene3_data_extraction.mp4",
+      "take": {"start": 2.0, "end": 20.0},
+      "overlays": [
+        {"text": "All simulation outputs, extracted automatically", "start": 1.5, "end": 15.0}
+      ]
+    },
+    {
+      "id": "restraint_systems",
+      "file": "raw/scene4_restraint_systems.mp4",
+      "take": {"start": 2.0, "end": 32.0},
+      "overlays": [
+        {"text": "Restraint systems: probabilistic injury risk", "start": 1.5, "end": 20.0},
+        {"text": "Compare design choices quantitatively", "start": 21.0, "end": 29.0}
+      ]
+    },
+    {
+      "id": "doe_exploration",
+      "file": "raw/scene5_doe_exploration.mp4",
+      "take": {"start": 2.0, "end": 17.0},
+      "overlays": [
+        {"text": "Explore the design space", "start": 1.5, "end": 8.0},
+        {"text": "Find the safest configuration", "start": 9.0, "end": 13.5}
+      ]
+    }
+  ],
+  "transition": {
+    "duration": 0.7,
+    "type": "fade",
+    "overlay_fade": 0.5
+  },
+  "music": {
+    "enabled": true,
+    "file": "assets/music.mp3",
+    "volume": 0.22,
+    "fade_in": 2.0,
+    "fade_out": 3.0
+  },
+  "web": {
+    "width": 1280,
+    "height": 720,
+    "video_bitrate": "600k",
+    "max_bitrate": "900k",
+    "bufsize": "1200k",
+    "audio_bitrate": "96k"
+  }
+}
